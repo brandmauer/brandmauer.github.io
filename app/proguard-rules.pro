@@ -1,5 +1,0 @@
--keep class com.sun.jna.** { *; }
--keep class * extends com.sun.jna.** { *; }
--keep class org.vosk.** { *; }
--dontwarn java.awt.**
--keep class com.k2fsa.sherpa.onnx.** { *; }
