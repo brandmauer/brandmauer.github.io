@@ -230,6 +230,11 @@ nav{justify-content:flex-end}
 .way .qrb.tg svg{width:132px;height:132px;max-width:100%;display:block}
 </style>
 
+<style>
+/* поддержать и контакты: по 2 в строке там же, где карточки приложений */
+@media(min-width:760px) and (max-width:1239px){.ways,.cg{grid-template-columns:1fr 1fr;gap:22px}}
+@media(min-width:760px) and (max-width:999px){.way{grid-template-columns:1fr}.way .qrb{grid-column:1;grid-row:auto;justify-self:start}}
+</style>
 </head><body>
 <div id="bar"></div>
 <nav><div class="nr"><a class="btn o" href="#support">Поддержать<span class="x2"> разработчика</span></a><a class="btn" href="#contacts">Контакты</a></div></nav>
